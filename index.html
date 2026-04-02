@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aula Exclusiva | Aloud</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #080808;
+      --text: #f0ece4;
+      --muted: #6b6560;
+      --accent: #e8d5a3;
+      --btn-bg: #e8d5a3;
+      --btn-text: #080808;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 24px;
+    }
+
+    .content {
+      max-width: 580px;
+      width: 100%;
+      text-align: center;
+      animation: fadeUp 0.9s ease both;
+    }
+
+    .eyebrow {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 28px;
+      opacity: 0.85;
+    }
+
+    h1 {
+      font-family: 'DM Sans', sans-serif;
+      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      font-weight: 400;
+      line-height: 1.35;
+      color: var(--text);
+      margin-bottom: 44px;
+      letter-spacing: -0.01em;
+    }
+
+    h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--btn-bg);
+      color: var(--btn-text);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 16px 40px;
+      border: none;
+      cursor: pointer;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      animation: fadeUp 0.9s 0.2s ease both;
+    }
+
+    .btn:hover {
+      opacity: 0.88;
+      transform: translateY(-1px);
+    }
+
+    footer {
+      padding: 28px 24px;
+      text-align: center;
+      border-top: 1px solid #1a1a1a;
+    }
+
+    .footer-links {
+      margin-bottom: 10px;
+    }
+
+    .footer-links a {
+      color: var(--muted);
+      font-size: 11px;
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+    }
+
+    .footer-info {
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 0.03em;
+      line-height: 1.8;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <div class="content">
+      <p class="eyebrow">Aula Exclusiva do Teacher Matheus</p>
+      <h1>
+        Clique no botão abaixo para assistir uma aula exclusiva sobre como você vai
+        <em>finalmente falar inglês.</em>
+      </h1>
+      <a href="https://matheusjerke.com.br/pv-ingst-v1/" class="btn">Assistir aula agora</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="#">Termos de uso e políticas de privacidade</a>
+    </div>
+    <div class="footer-info">
+      CNPJ: 29.494.221/0001-45 &nbsp;|&nbsp; suporte@aloud.com.br<br/>
+      Desenvolvido por Aloud
+    </div>
+  </footer>
+
+</body>
+</html>
